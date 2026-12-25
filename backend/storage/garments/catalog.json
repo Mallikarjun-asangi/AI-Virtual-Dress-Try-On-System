@@ -1,0 +1,68 @@
+[
+  {
+    "id": "g-emerald-dress",
+    "name": "Emerald Silk Midi Dress",
+    "brand": "Atelier Lumiere",
+    "category": "dresses",
+    "price": 189.0,
+    "color": "Emerald Green",
+    "description": "Emerald green satin midi wrap dress with flutter sleeves and flowing A-line silhouette",
+    "filename": "emerald-silk-dress.png",
+    "sku": "AL-DR-101"
+  },
+  {
+    "id": "g-denim-jacket",
+    "name": "Classic Indigo Denim Jacket",
+    "brand": "Northloom Supply",
+    "category": "upper_body",
+    "price": 124.0,
+    "color": "Medium Indigo",
+    "description": "Classic medium-wash indigo denim trucker jacket with silver buttons and chest pockets",
+    "filename": "classic-denim-jacket.png",
+    "sku": "NL-UP-204"
+  },
+  {
+    "id": "g-ivory-blazer",
+    "name": "Ivory Tailored Linen Blazer",
+    "brand": "Maison Solis",
+    "category": "upper_body",
+    "price": 215.0,
+    "color": "Ivory Cream",
+    "description": "Tailored ivory cream single-breasted linen blazer with structured lapels",
+    "filename": "ivory-linen-blazer.png",
+    "sku": "MS-UP-310"
+  },
+  {
+    "id": "g-velvet-gown",
+    "name": "Midnight Velvet Evening Gown",
+    "brand": "Atelier Lumiere",
+    "category": "dresses",
+    "price": 340.0,
+    "color": "Midnight Navy",
+    "description": "Deep navy midnight velvet floor-length evening gown with draped neckline",
+    "filename": "midnight-velvet-gown.png",
+    "sku": "AL-DR-412"
+  },
+  {
+    "id": "g-terracotta-trousers",
+    "name": "Terracotta Pleated Trousers",
+    "brand": "Studio Kova",
+    "category": "lower_body",
+    "price": 138.0,
+    "color": "Terracotta Rust",
+    "description": "High-waisted terracotta rust tailored wide-leg pleated trousers",
+    "filename": "terracotta-trousers.png",
+    "sku": "SK-LW-509"
+  },
+  {
+    "id": "g-breton-sweater",
+    "name": "Breton Striped Knit Sweater",
+    "brand": "Harbor & Loom",
+    "category": "upper_body",
+    "price": 98.0,
+    "color": "Cream / Navy",
+    "description": "Crisp cream and navy horizontal striped Breton knit crewneck sweater",
+    "filename": "breton-knit-sweater.png",
+    "sku": "HL-UP-618"
+  }
+]
